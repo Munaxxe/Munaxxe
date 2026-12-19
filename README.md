@@ -311,7 +311,7 @@ A selection from my repositories, grouped by discipline. Each card links to its 
 <br><a href="https://github.com/Munaxxe/solar1on1"><b>REPOSITORY →</b></a> · <a href="https://solar1on1.co.zw/"><b>LIVE SITE →</b></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Munaxxe/munaxxePortfolio"><img src="https://image.thum.io/get/width/900/crop/675/wait/6/https://munaxxe.co.zw/" alt="Home page of the Munaxxe portfolio website" width="100%"></a>
+<a href="https://github.com/Munaxxe/munaxxePortfolio"><img src="assets/projects/munaxxehomepage.PNG" alt="Home page of the Munaxxe portfolio website" width="100%"></a>
 <br><b>MUNAXXE PORTFOLIO</b>
 <br>Modern web resume and portfolio website.
 <br><sub><code>HTML</code> <code>CSS</code> <code>Web design</code></sub>
