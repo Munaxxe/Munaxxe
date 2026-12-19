@@ -33,7 +33,7 @@
 
 I'm Munashe, an industrial electronics engineer based in Harare. I like problems that don't fit inside one discipline: a single product can need a circuit, a firmware loop, a mounting design and a web dashboard, and I enjoy being the person who can move between all four.
 
-I hold a **First-Class BEng (Hons) in Industrial Electronics Engineering** and have close to three years of hands-on experience in electrical and solar systems: installation, commissioning, maintenance and fault diagnosis. Working on real installations keeps my designs practical.
+I hold a **First-Class BEng (Hons) in Industrial Electronics Engineering** and have close to five years of hands-on experience in electrical and solar systems: installation, commissioning, maintenance and fault diagnosis. Working on real installations keeps my designs practical.
 
 Most of what I build sits between the physical and the digital: embedded devices, IoT and monitoring systems, automation, CAD models, and the software that ties them together.
 
