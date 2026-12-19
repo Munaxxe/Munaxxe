@@ -311,27 +311,11 @@ A selection from my repositories, grouped by discipline. Each card links to its 
 <br><a href="https://github.com/Munaxxe/solar1on1"><b>REPOSITORY →</b></a> · <a href="https://solar1on1.co.zw/"><b>LIVE SITE →</b></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Munaxxe/munaxxePortfolio"><img src="https://image.thum.io/get/width/900/crop/675/https://munaxxe.co.zw/" alt="Home page of the Munaxxe portfolio website" width="100%"></a>
+<a href="https://github.com/Munaxxe/munaxxePortfolio"><img src="https://image.thum.io/get/width/900/crop/675/wait/6/https://munaxxe.co.zw/" alt="Home page of the Munaxxe portfolio website" width="100%"></a>
 <br><b>MUNAXXE PORTFOLIO</b>
 <br>Modern web resume and portfolio website.
 <br><sub><code>HTML</code> <code>CSS</code> <code>Web design</code></sub>
 <br><a href="https://github.com/Munaxxe/munaxxePortfolio"><b>REPOSITORY →</b></a> · <a href="https://munaxxe.co.zw/"><b>LIVE SITE →</b></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Munaxxe/wolfsoft"><img src="https://image.thum.io/get/width/900/crop/675/https://munaxxe.github.io/wolfsoft/" alt="Home page of the WolfSoft website" width="100%"></a>
-<br><b>WOLFSOFT WEBSITE</b>
-<br>Website with home and store pages.
-<br><sub><code>HTML</code> <code>CSS</code> <code>JavaScript</code></sub>
-<br><a href="https://github.com/Munaxxe/wolfsoft"><b>REPOSITORY →</b></a> · <a href="https://munaxxe.github.io/wolfsoft/"><b>LIVE SITE →</b></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Munaxxe/Web-Based-Calculator-Project"><img src="https://image.thum.io/get/width/900/crop/675/https://munaxxe.github.io/Web-Based-Calculator-Project/" alt="The web-based calculator interface" width="100%"></a>
-<br><b>WEB-BASED CALCULATOR</b>
-<br>Browser-based calculator with a keypad and basic arithmetic, built with HTML, CSS and JavaScript.
-<br><sub><code>HTML</code> <code>CSS</code> <code>JavaScript</code></sub>
-<br><a href="https://github.com/Munaxxe/Web-Based-Calculator-Project"><b>REPOSITORY →</b></a> · <a href="https://munaxxe.github.io/Web-Based-Calculator-Project/"><b>LIVE SITE →</b></a>
 </td>
 </tr>
 </table>
@@ -347,6 +331,8 @@ A selection from my repositories, grouped by discipline. Each card links to its 
 | [**Car Rental System**](https://github.com/Munaxxe/Car-Rental-System) | Windows desktop application for managing vehicle rental operations. |
 | [**ECO Platform**](https://github.com/Munaxxe/Eco-Platform-using-Cplusplus) | C++ console application that explores an ECO platform through a menu-driven interface. |
 | [**Scratch Programming Learning Platform**](https://github.com/Munaxxe/Scratch-Programming-Learning-Platform-Tech4Tugwi) | Demo Scratch programming learning platform for Tech4Tugwi, built with HTML, CSS and JavaScript. |
+| [**Web-Based Calculator**](https://github.com/Munaxxe/Web-Based-Calculator-Project) | Browser-based calculator with a keypad and basic arithmetic, built with HTML, CSS and JavaScript. [Live demo →](https://munaxxe.github.io/Web-Based-Calculator-Project/) |
+| [**My Gmail Signature**](https://github.com/Munaxxe/My-Gmail-Signature) | Clean, minimal Gmail email signature built with HTML tables and inline CSS for broad email-client compatibility, with step-by-step install instructions. |
 
 ---
 
