@@ -140,92 +140,213 @@ electronics · embedded · automation · CAD · software · IoT · renewable ene
 
 <a id="projects"></a>
 
-## // FEATURED_PROJECTS
+## // PROJECTS
+
+A selection from my repositories, grouped by discipline. Each card links to its repository.
+
+### EMBEDDED SYSTEMS &amp; IOT
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Munaxxe/ESP32-CAM-Robot-Car"><img src="assets/projects/esp32-cam-robot-car.jpg" alt="Wiring diagram of the ESP32-CAM robot car: ESP32-CAM, L298N motor driver, four DC motors, buzzer and battery" width="100%"></a>
+<br><b>ESP32-CAM ROBOT CAR</b>
+<br>Four-motor robot car built around an ESP32-CAM and an L298N motor driver, with a buzzer and a 7-12 V battery supply.
+<br><sub><code>ESP32-CAM</code> <code>C++ / Arduino</code> <code>L298N</code> <code>DC motors</code></sub>
+<br><a href="https://github.com/Munaxxe/ESP32-CAM-Robot-Car"><b>REPOSITORY →</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Munaxxe/Car-Accident-Detection-Munaxxe"><img src="assets/projects/smart-vehicle-platform.jpg" alt="Circuit diagrams of the accident detection system and the ESP32 Bluetooth car" width="100%"></a>
+<br><b>SMART VEHICLE PLATFORM</b>
+<br>Two independent circuits on one vehicle platform: an automatic accident alert system and an Android-controlled Bluetooth car.
+<br><sub><code>Arduino Nano</code> <code>ESP32</code> <code>MPU6050</code> <code>SIM800L</code> <code>Bluetooth</code></sub>
+<br><a href="https://github.com/Munaxxe/Car-Accident-Detection-Munaxxe"><b>REPOSITORY →</b></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Munaxxe/Home-Automation-using-Raspberry-Pi"><img src="assets/projects/home-automation-pi.jpg" alt="IoT home automation circuit" width="100%"></a>
+<br><b>HOME AUTOMATION USING RASPBERRY PI</b>
+<br>Web-controlled home automation: a Flask interface switches lights, air conditioning, a stove and plugs over a serial link to the circuit.
+<br><sub><code>Python</code> <code>Flask</code> <code>Serial</code> <code>IoT</code></sub>
+<br><a href="https://github.com/Munaxxe/Home-Automation-using-Raspberry-Pi"><b>REPOSITORY →</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Munaxxe/Smart-Building-Power-Management"><img src="assets/projects/smart-building.jpg" alt="Smart building power management circuit diagram" width="100%"></a>
+<br><b>SMART BUILDING POWER MANAGEMENT</b>
+<br>Arduino Uno system that switches the light and air conditioner according to occupancy, daylight and temperature, with an LCD display and SMS reports.
+<br><sub><code>Arduino</code> <code>PIR</code> <code>LM35</code> <code>SIM900D</code> <code>Proteus</code></sub>
+<br><a href="https://github.com/Munaxxe/Smart-Building-Power-Management"><b>REPOSITORY →</b></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Munaxxe/Smart-Bin-System-Munaxxe"><img src="assets/projects/smart-bin.jpg" alt="The smart bin prototype outdoors" width="100%"></a>
+<br><b>SMART BIN SYSTEM</b>
+<br>IoT waste monitoring: tracks the fill level (empty, medium or full) and the lid position, and sends them to a ThingSpeak dashboard.
+<br><sub><code>IoT</code> <code>ThingSpeak</code> <code>Sensors</code> <code>Embedded</code></sub>
+<br><a href="https://github.com/Munaxxe/Smart-Bin-System-Munaxxe"><b>REPOSITORY →</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Munaxxe/Water-Quality-Monitoring-System"><img src="assets/projects/water-quality.jpg" alt="The water quality monitoring prototype with jars, funnel and enclosure on a wooden base" width="100%"></a>
+<br><b>WATER QUALITY MONITORING SYSTEM</b>
+<br>ESP32-based system that measures temperature, pH and turbidity, runs filtration and chemical dosing pumps automatically, shows readings on an LCD and uploads data to ThingSpeak.
+<br><sub><code>ESP32</code> <code>ThingSpeak</code> <code>pH</code> <code>Turbidity</code></sub>
+<br><a href="https://github.com/Munaxxe/Water-Quality-Monitoring-System"><b>REPOSITORY →</b></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Munaxxe/LI-Fi-Based-Audio-Transmission-Prototype-Munaxxe"><img src="assets/projects/lifi-audio.jpg" alt="The Li-Fi transmitter and receiver boards" width="100%"></a>
+<br><b>LI-FI AUDIO + TEXT TRANSMISSION</b>
+<br>Prototype that sends audio and text wirelessly using visible light: a modulated light source at the transmitter and a light-sensitive receiver that recovers the signal.
+<br><sub><code>Li-Fi</code> <code>Visible light communication</code> <code>Embedded</code></sub>
+<br><a href="https://github.com/Munaxxe/LI-Fi-Based-Audio-Transmission-Prototype-Munaxxe"><b>REPOSITORY →</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Munaxxe/Piezoelectricity-Automated-Street-Lighting"><img src="assets/projects/piezo-street-lighting.jpg" alt="Circuit diagram of the piezo-hump power generator" width="100%"></a>
+<br><b>PIEZOELECTRICITY AUTOMATED STREET LIGHTING</b>
+<br>Piezoelectric power generator circuit designed to power street lighting.
+<br><sub><code>Piezoelectric</code> <code>Power generation</code> <code>Circuit design</code></sub>
+<br><a href="https://github.com/Munaxxe/Piezoelectricity-Automated-Street-Lighting"><b>REPOSITORY →</b></a>
+</td>
+</tr>
+</table>
+
+### AUTOMATION &amp; INDUSTRIAL
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Munaxxe/Automated-Mine-Elevator-Munaxxe"><img src="assets/projects/mine-elevator.jpg" alt="The automated mine hoist prototype" width="100%"></a>
+<br><b>AUTOMATED MINE ELEVATOR</b>
+<br>Arduino-based mine elevator prototype with biometric access control, load monitoring, floor detection, and motor and door control.
+<br><sub><code>Arduino</code> <code>Biometric access</code> <code>Load monitoring</code> <code>Motor control</code></sub>
+<br><a href="https://github.com/Munaxxe/Automated-Mine-Elevator-Munaxxe"><b>REPOSITORY →</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Munaxxe/Automated-Bottle-Recycling-System---Munaxxe"><img src="assets/projects/bottle-recycling.jpg" alt="SolidWorks model of a conveyor carrying bottles" width="100%"></a>
+<br><b>AUTOMATED BOTTLE RECYCLING SYSTEM</b>
+<br>Conveyor-based bottle recycling system modelled and animated with a SolidWorks motion study.
+<br><sub><code>SolidWorks</code> <code>Motion study</code> <code>Conveyor</code></sub>
+<br><a href="https://github.com/Munaxxe/Automated-Bottle-Recycling-System---Munaxxe"><b>REPOSITORY →</b></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Munaxxe/Quality-Control-Using-Machine-Vision-and-Robotic-Arm-Manipulators"><img src="assets/projects/quality-control.jpg" alt="An orange on the conveyor of the quality control rig" width="100%"></a>
+<br><b>QUALITY CONTROL WITH MACHINE VISION</b>
+<br>Group project at Chinhoyi University of Technology: an automated quality control system that uses machine vision and a pneumatic manipulator to inspect and sort oranges on a conveyor.
+<br><sub><code>Machine vision</code> <code>Image processing</code> <code>Pneumatics</code></sub>
+<br><a href="https://github.com/Munaxxe/Quality-Control-Using-Machine-Vision-and-Robotic-Arm-Manipulators"><b>REPOSITORY →</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Munaxxe/Asbestos-Manufacturing-Plant-Process-Flow-System"><img src="assets/projects/asbestos-flow.jpg" alt="Process flow chart of an asbestos manufacturing plant" width="100%"></a>
+<br><b>ASBESTOS MANUFACTURING PLANT PROCESS FLOW</b>
+<br>Process flow chart of an asbestos manufacturing plant.
+<br><sub><code>Process flow</code> <code>Industrial processes</code></sub>
+<br><a href="https://github.com/Munaxxe/Asbestos-Manufacturing-Plant-Process-Flow-System"><b>REPOSITORY →</b></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Munaxxe/Medical-Assistance-System---Munaxxe"><img src="assets/projects/medical-assistance.jpg" alt="Title slide of the 24/7 automated health monitoring and medical assistance system presentation" width="100%"></a>
+<br><b>24/7 MEDICAL ASSISTANCE SYSTEM</b>
+<br>Automated health monitoring and medical assistance system for the elderly and the physically inactive who live alone or under minimal supervision.
+<br><sub><code>Health monitoring</code> <code>Assistive technology</code></sub>
+<br><a href="https://github.com/Munaxxe/Medical-Assistance-System---Munaxxe"><b>REPOSITORY →</b></a>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
 
 <a id="design"></a>
 
-#### PRJ-01 · QUADCOPTER DESIGN (SOLIDWORKS)
-![MECHANICAL](https://img.shields.io/badge/MECHANICAL_%C2%B7_CAD-89CFF0?style=flat-square) ![PUBLISHED](https://img.shields.io/badge/REPO_PUBLISHED-39D98A?style=flat-square)
+### MECHANICAL DESIGN &amp; CAD
 
-<a href="https://github.com/Munaxxe/Quadcopter-Drone-Design-Munaxxe"><img src="https://raw.githubusercontent.com/Munaxxe/Quadcopter-Drone-Design-Munaxxe/main/drone-Munaxxe.JPG" alt="SolidWorks render of the quadcopter design: four rotors, red propellers and a grey main body" width="520"></a>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Munaxxe/Quadcopter-Drone-Design-Munaxxe"><img src="assets/projects/quadcopter.jpg" alt="SolidWorks render of the quadcopter design: four rotors, red propellers and a grey main body" width="100%"></a>
+<br><b>QUADCOPTER DESIGN (SOLIDWORKS)</b>
+<br>A quadcopter modelled part by part in SolidWorks and brought together in a complete assembly: main body, motors, propellers with caps, and a camera with its mounting plate.
+<br><sub><code>SolidWorks</code> <code>Part modelling</code> <code>Assembly modelling</code></sub>
+<br><a href="https://github.com/Munaxxe/Quadcopter-Drone-Design-Munaxxe"><b>REPOSITORY →</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Munaxxe/Wooden-PALLET-CAD-model"><img src="assets/projects/wooden-pallet.jpg" alt="SolidWorks render of a wooden pallet" width="100%"></a>
+<br><b>WOODEN PALLET CAD MODEL</b>
+<br>A wooden pallet modelled in SolidWorks as an assembly, with a bill of materials drawing.
+<br><sub><code>SolidWorks</code> <code>Assembly</code> <code>BOM drawing</code></sub>
+<br><a href="https://github.com/Munaxxe/Wooden-PALLET-CAD-model"><b>REPOSITORY →</b></a>
+</td>
+</tr>
+</table>
 
-A quadcopter modelled part by part in SolidWorks and brought together in a complete assembly: main body, motors, propellers with caps, and a camera with its mounting plate.
+### WEB &amp; SOFTWARE
 
-**Design focus:** `CAD modelling` `Mechanical design` `Component arrangement` `Structural considerations`
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Munaxxe/kubernetshub"><img src="https://image.thum.io/get/width/900/crop/675/https://kubernetshub.co.zw/" alt="Home page of the Kubernets Hub website" width="100%"></a>
+<br><b>KUBERNETS HUB WEBSITE</b>
+<br>Multi-page business website with home, about, projects, store and contact pages.
+<br><sub><code>HTML</code> <code>CSS</code> <code>JavaScript</code></sub>
+<br><a href="https://github.com/Munaxxe/kubernetshub"><b>REPOSITORY →</b></a> · <a href="https://kubernetshub.co.zw/"><b>LIVE SITE →</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Munaxxe/WolfSoftEngineering"><img src="https://image.thum.io/get/width/900/crop/675/https://wolfsoftengineering.co.zw/" alt="Home page of the WolfSoft Engineering website" width="100%"></a>
+<br><b>WOLFSOFT ENGINEERING WEBSITE</b>
+<br>Corporate website for WolfSoft Engineering, covering electrical and instrumentation, industrial and home automation, project management and electrical products distribution.
+<br><sub><code>HTML</code> <code>CSS</code> <code>JavaScript</code></sub>
+<br><a href="https://github.com/Munaxxe/WolfSoftEngineering"><b>REPOSITORY →</b></a> · <a href="https://wolfsoftengineering.co.zw/"><b>LIVE SITE →</b></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Munaxxe/solar1on1"><img src="https://image.thum.io/get/width/900/crop/675/https://solar1on1.co.zw/" alt="Home page of the Solar 1on1 platform" width="100%"></a>
+<br><b>SOLAR 1ON1</b>
+<br>Solar planning platform: start with the appliances you want to power and work towards a solar plan.
+<br><sub><code>HTML</code> <code>CSS</code> <code>JavaScript</code></sub>
+<br><a href="https://github.com/Munaxxe/solar1on1"><b>REPOSITORY →</b></a> · <a href="https://solar1on1.co.zw/"><b>LIVE SITE →</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Munaxxe/munaxxePortfolio"><img src="https://image.thum.io/get/width/900/crop/675/https://munaxxe.co.zw/" alt="Home page of the Munaxxe portfolio website" width="100%"></a>
+<br><b>MUNAXXE PORTFOLIO</b>
+<br>Modern web resume and portfolio website.
+<br><sub><code>HTML</code> <code>CSS</code> <code>Web design</code></sub>
+<br><a href="https://github.com/Munaxxe/munaxxePortfolio"><b>REPOSITORY →</b></a> · <a href="https://munaxxe.co.zw/"><b>LIVE SITE →</b></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Munaxxe/wolfsoft"><img src="https://image.thum.io/get/width/900/crop/675/https://munaxxe.github.io/wolfsoft/" alt="Home page of the WolfSoft website" width="100%"></a>
+<br><b>WOLFSOFT WEBSITE</b>
+<br>Website with home and store pages.
+<br><sub><code>HTML</code> <code>CSS</code> <code>JavaScript</code></sub>
+<br><a href="https://github.com/Munaxxe/wolfsoft"><b>REPOSITORY →</b></a> · <a href="https://munaxxe.github.io/wolfsoft/"><b>LIVE SITE →</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Munaxxe/Web-Based-Calculator-Project"><img src="https://image.thum.io/get/width/900/crop/675/https://munaxxe.github.io/Web-Based-Calculator-Project/" alt="The web-based calculator interface" width="100%"></a>
+<br><b>WEB-BASED CALCULATOR</b>
+<br>Browser-based calculator with a keypad and basic arithmetic, built with HTML, CSS and JavaScript.
+<br><sub><code>HTML</code> <code>CSS</code> <code>JavaScript</code></sub>
+<br><a href="https://github.com/Munaxxe/Web-Based-Calculator-Project"><b>REPOSITORY →</b></a> · <a href="https://munaxxe.github.io/Web-Based-Calculator-Project/"><b>LIVE SITE →</b></a>
+</td>
+</tr>
+</table>
 
-<details>
-<summary>▸ DETAILS</summary>
+### MORE REPOSITORIES
 
-- Stack: `SolidWorks` `Part modelling` `Assembly modelling`
-- The image above is a render of the designed model.
-- The repository contains the individual part files and the complete assembly (`CompleteDrone.SLDASM`).
-
-</details>
-
-[**REPOSITORY →**](https://github.com/Munaxxe/Quadcopter-Drone-Design-Munaxxe)
-
----
-
-#### PRJ-02 · KUBERNETS HUB WEBSITE
-![WEB](https://img.shields.io/badge/WEB_DEVELOPMENT-89CFF0?style=flat-square) ![PUBLISHED](https://img.shields.io/badge/REPO_PUBLISHED-39D98A?style=flat-square)
-
-<a href="https://kubernetshub.co.zw/"><img src="https://image.thum.io/get/width/900/crop/560/https://kubernetshub.co.zw/" alt="Preview of the Kubernets Hub website" width="480"></a>
-
-Multi-page business website with home, about, projects, store and contact pages.
-
-**Stack:** `HTML` `CSS` `JavaScript`
-
-<details>
-<summary>▸ DETAILS</summary>
-
-- Static site with its own custom domain configured in the repository.
-- Built as part of my web development and digital solutions work.
-
-</details>
-
-[**REPOSITORY →**](https://github.com/munaxxe/kubernetshub) · [**LIVE SITE →**](https://kubernetshub.co.zw/)
-
----
-
-#### PRJ-03 · WOLFSOFT ENGINEERING WEBSITE
-![WEB](https://img.shields.io/badge/WEB_DEVELOPMENT-89CFF0?style=flat-square) ![LIVE](https://img.shields.io/badge/LIVE-39D98A?style=flat-square)
-
-<a href="https://wolfsoftengineering.co.zw/"><img src="https://image.thum.io/get/width/900/crop/560/https://wolfsoftengineering.co.zw/" alt="Preview of the Wolfsoft Engineering website" width="480"></a>
-
-Corporate website for WolfSoft Engineering, covering electrical and instrumentation, industrial and home automation, project management and electrical products distribution.
-
-**Stack:** `HTML` `CSS` `JavaScript`
-
-<details>
-<summary>▸ DETAILS</summary>
-
-- Home page with services, products, opening hours and a quote-request flow, plus a contact page and a promo video.
-- The live site credits the design to Munaxxe.
-
-</details>
-
-[**REPOSITORY →**](https://github.com/munaxxe/WolfSoftEngineering) · [**LIVE SITE →**](https://wolfsoftengineering.co.zw/)
-
----
-
-#### PRJ-04 · ESP32-CAM ROBOT CAR
-![ELECTRONICS](https://img.shields.io/badge/ELECTRONICS-89CFF0?style=flat-square) ![PUBLISHED](https://img.shields.io/badge/REPO_PUBLISHED-39D98A?style=flat-square)
-
-<a href="https://github.com/munaxxe/ESP32-CAM-Robot-Car"><img src="https://raw.githubusercontent.com/munaxxe/ESP32-CAM-Robot-Car/main/RoboCarCircuit.JPG" alt="Wiring diagram of the ESP32-CAM robot car: ESP32-CAM, L298N motor driver, four DC motors, buzzer and battery" width="360"></a>
-
-Four-motor robot car built around an ESP32-CAM and an L298N motor driver, with a buzzer and a 7-12 V battery supply.
-
-**Stack:** `ESP32-CAM` `C++ / Arduino` `L298N` `DC motors`
-
-<details>
-<summary>▸ DETAILS</summary>
-
-- The battery feeds both the motor driver and the ESP32-CAM; four control lines run from the ESP32-CAM to the L298N, and a buzzer is wired to the ESP32-CAM.
-- The repository contains the Arduino sketch (`ESP32-CAM_Robot_Car.ino`) and the wiring diagram shown above.
-
-</details>
-
-[**REPOSITORY →**](https://github.com/munaxxe/ESP32-CAM-Robot-Car)
+| PROJECT | DESCRIPTION |
+|---|---|
+| [**Water Level Monitoring System**](https://github.com/Munaxxe/Water-Level-Monitoring-System) | Proteus simulation and Arduino firmware for monitoring water level, with a GSM module library. |
+| [**Traffic Lights System**](https://github.com/Munaxxe/Traffic-Lights-System) | Arduino traffic lights system with a Proteus simulation. |
+| [**Vehicle-in-Transit Weight Monitoring**](https://github.com/Munaxxe/Vehicle-in-Transit-Weight-Monitoring-System-Project) | Proteus simulation and Arduino code for monitoring vehicle weight in transit. |
+| [**Banana Fibre Extractor (CAD)**](https://github.com/Munaxxe/Banana-Fibre-Extractor-CAD-model) | SolidWorks model of a banana fibre extractor: main frame, cutter and pulley shafts, belts and conveyor bed. Assembly in progress. |
+| [**Car Rental System**](https://github.com/Munaxxe/Car-Rental-System) | Windows desktop application for managing vehicle rental operations. |
+| [**ECO Platform**](https://github.com/Munaxxe/Eco-Platform-using-Cplusplus) | C++ console application that explores an ECO platform through a menu-driven interface. |
+| [**Scratch Programming Learning Platform**](https://github.com/Munaxxe/Scratch-Programming-Learning-Platform-Tech4Tugwi) | Demo Scratch programming learning platform for Tech4Tugwi, built with HTML, CSS and JavaScript. |
 
 ---
 
