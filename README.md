@@ -356,7 +356,7 @@ A product concept that turns an idea into a realistic technical prototype. It is
 - Identify the components and materials required.
 - Help people see how their ideas could become real-world projects.
 
-The [repository](https://github.com/munaxxe/i2p) holds the pre-launch website, with a launch target of 1 January 2027 (see [i2p.co.zw](https://i2p.co.zw/)).
+The [repository](https://github.com/munaxxe/i2p) holds the pre-launch website, with a launch target of 2027 (see [i2p.co.zw](https://i2p.co.zw/)).
 
 #### IOT &amp; SMART HOME AUTOMATION
 ![EXPLORING](https://img.shields.io/badge/EXPLORING-20C7B7?style=flat-square)
