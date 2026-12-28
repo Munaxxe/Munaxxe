@@ -188,7 +188,7 @@ A selection from my repositories, grouped by discipline. Each card links to its 
 <br><a href="https://github.com/Munaxxe/Smart-Bin-System-Munaxxe"><b>REPOSITORY →</b></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Munaxxe/Water-Quality-Monitoring-System"><img src="assets/projects/water-quality.jpg" alt="The water quality monitoring prototype with jars, funnel and enclosure on a wooden base" width="100%"></a>
+<a href="https://github.com/Munaxxe/Water-Quality-Monitoring-System"><img src="assets/projects/smart-water-system-munaxxe.png" alt="The water quality monitoring prototype with jars, funnel and enclosure on a wooden base" width="100%"></a>
 <br><b>WATER QUALITY MONITORING SYSTEM</b>
 <br>ESP32-based system that measures temperature, pH and turbidity, runs filtration and chemical dosing pumps automatically, shows readings on an LCD and uploads data to ThingSpeak.
 <br><sub><code>ESP32</code> <code>ThingSpeak</code> <code>pH</code> <code>Turbidity</code></sub>
