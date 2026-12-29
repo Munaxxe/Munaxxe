@@ -149,7 +149,7 @@ A selection from my repositories, grouped by discipline. Each card links to its 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Munaxxe/ESP32-CAM-Robot-Car"><img src="assets/projects/esp32-cam-robot-car.jpg" alt="Wiring diagram of the ESP32-CAM robot car: ESP32-CAM, L298N motor driver, four DC motors, buzzer and battery" width="100%"></a>
+<a href="https://github.com/Munaxxe/ESP32-CAM-Robot-Car"><img src="assets/projects/esp32-cam-car.png" alt="Wiring diagram of the ESP32-CAM robot car: ESP32-CAM, L298N motor driver, four DC motors, buzzer and battery" width="100%"></a>
 <br><b>ESP32-CAM ROBOT CAR</b>
 <br>Four-motor robot car built around an ESP32-CAM and an L298N motor driver, with a buzzer and a 7-12 V battery supply.
 <br><sub><code>ESP32-CAM</code> <code>C++ / Arduino</code> <code>L298N</code> <code>DC motors</code></sub>
