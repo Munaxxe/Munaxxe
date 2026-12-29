@@ -156,8 +156,8 @@ A selection from my repositories, grouped by discipline. Each card links to its 
 <br><a href="https://github.com/Munaxxe/ESP32-CAM-Robot-Car"><b>REPOSITORY →</b></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Munaxxe/Car-Accident-Detection-Munaxxe"><img src="assets/projects/smart-vehicle-platform.jpg" alt="Circuit diagrams of the accident detection system and the ESP32 Bluetooth car" width="100%"></a>
-<br><b>SMART VEHICLE PLATFORM</b>
+<a href="https://github.com/Munaxxe/Car-Accident-Detection-Munaxxe"><img src="assets/projects/smart-vehicle-platform.png" alt="Circuit diagrams of the accident detection system and the ESP32 Bluetooth car" width="100%"></a>
+<br><b>CAR ACCIDENT MONITORING PLATFORM</b>
 <br>Two independent circuits on one vehicle platform: an automatic accident alert system and an Android-controlled Bluetooth car.
 <br><sub><code>Arduino Nano</code> <code>ESP32</code> <code>MPU6050</code> <code>SIM800L</code> <code>Bluetooth</code></sub>
 <br><a href="https://github.com/Munaxxe/Car-Accident-Detection-Munaxxe"><b>REPOSITORY →</b></a>
