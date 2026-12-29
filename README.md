@@ -181,7 +181,7 @@ A selection from my repositories, grouped by discipline. Each card links to its 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Munaxxe/Smart-Bin-System-Munaxxe"><img src="assets/projects/smart-bin.jpg" alt="The smart bin prototype outdoors" width="100%"></a>
+<a href="https://github.com/Munaxxe/Smart-Bin-System-Munaxxe"><img src="assets/projects/smart-bin.png" alt="The smart bin prototype outdoors" width="100%"></a>
 <br><b>SMART BIN SYSTEM</b>
 <br>IoT waste monitoring: tracks the fill level (empty, medium or full) and the lid position, and sends them to a ThingSpeak dashboard.
 <br><sub><code>IoT</code> <code>ThingSpeak</code> <code>Sensors</code> <code>Embedded</code></sub>
